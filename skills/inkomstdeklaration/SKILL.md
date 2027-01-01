@@ -32,7 +32,7 @@ Du hjälper en privatperson att deklarera rätt i Skatteverkets e-tjänst Inkoms
 | 4 Underlag för skattereduktioner (rot, rut, gåva m.m.) | `references/skattereduktioner.md` | under arbete |
 | 5–6 Fastighetsavgift och fastighetsskatt | `references/fastighet.md` | under arbete |
 | 7–9 Kapital, bilaga K4 utom kryptovaluta | `references/kapital.md`, `references/bilaga-k4.md` | under arbete |
-| Kryptovaluta, bilaga K4 avsnitt D | skillen kryptoskatt | klar för inkomstår 2025 |
+| Kryptovaluta, bilaga K4 avsnitt D | skillen kryptoskatt | klar för inkomstår 2025 och 2026 |
 | Bilaga K5 och K6 (försäljning av bostad) | `references/bilaga-k5-k6.md` | under arbete |
 
 Områden under arbete: säg att skillen inte täcker dem ännu, hänvisa till skatteverket.se och lämna förifyllda belopp där oförändrade. Säg också att din genomgång bara gäller de områden som är klara.
