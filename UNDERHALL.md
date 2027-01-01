@@ -30,7 +30,7 @@ Källor: Skatteverkets sidor om resor till och från arbetet, traktamente, avdra
 
 ## kryptoskatt – varje år
 
-Belopp, datum och blankettens år står i `skills/kryptoskatt/references/inkomstar-ÅÅÅÅ.md`. Reglerna i de andra filerna ändras när Skatteverket ändrar sin vägledning, inte bara vid årsskiftet.
+Belopp, datum och blankettens år står i `skills/kryptoskatt/references/inkomstar-ÅÅÅÅ.md`. Månadskontroll och logg står i `skills/kryptoskatt/references/UNDERHALL.md`. Reglerna i de andra filerna ändras när Skatteverket ändrar sin vägledning, inte bara vid årsskiftet.
 
 1. Skapa `skills/kryptoskatt/references/inkomstar-ÅÅÅÅ.md` från förra årets fil. Hämta datum från sidan Datum för deklarationen. Behåll förra årets fil.
 2. Ladda ner bilaga K4 (SKV 2104) för det nya inkomståret. Jämför avsnitt D med `references/k4-avsnitt-d.md`: rubrik, kolumner, antal rader, hela kronor, och att summa vinst går till punkt 7.5 och hela summa förlust till punkt 8.4. Skriv blankettens märkning, till exempel SKV 2104 28 sv web 01, i årsfilen.

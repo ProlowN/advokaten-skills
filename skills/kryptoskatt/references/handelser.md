@@ -112,7 +112,7 @@ Ett certifikat med bitcoin som underliggande tillgång redovisas på K4 avsnitt 
 
 CFD med valuta som underliggande egendom redovisas på K4 avsnitt C. Hela förlusten får dras av. CFD med råvara som underliggande egendom redovisas på K4 avsnitt D, och förlusten kvoteras till 70 procent. En CFD eller perpetual med kryptovaluta som underliggande har ingen egen rad i Skatteverkets tabell. Rättslig vägledning säger att ett derivat med kryptotillgång som underliggande beskattas enligt 52 kap., eftersom den underliggande egendomen styr. Gissa inte avsnitt. Läs prospektet och tabellen Så redovisar du olika värdepapper, eller hänvisa till Skatteverket.
 
-Har användaren handlat CFD under 2025 hos CMC Markets, IG Markets, Skilling eller RoboMarkets kan resultatet redan stå i specifikationen och vara förifyllt. Redovisa det då inte en gång till på K4. Källa: Skatteverket, Exempel för dig som ska deklarera aktier och övriga värdepapper.
+Har användaren handlat CFD under 2025 hos CMC Markets, IG Markets, Skilling eller RoboMarkets kan resultatet redan stå i specifikationen och vara förifyllt. Redovisa det då inte en gång till på K4. Källa: Skatteverket, Exempel för dig som ska deklarera aktier och övriga värdepapper. Gäller exemplet ett annat inkomstår: läs den aktuella sidan innan du säger att resultatet är förifyllt.
 
 ## Källor
 

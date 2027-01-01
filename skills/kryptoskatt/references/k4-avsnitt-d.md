@@ -2,7 +2,7 @@
 
 Kryptovaluta, bitcoin och virtuell valuta redovisas på bilaga K4 avsnitt D. Källa: Skatteverket, Deklarera aktier och övriga värdepapper, och sidan Kryptovalutor.
 
-Blankettens år och märkning står i `inkomstar-ÅÅÅÅ.md`. För inkomstår 2025 är det SKV 2104, märkt SKV 2104 28 sv web 01. Välj inkomstår på blankettens sida. En omprövning ska använda blanketten för det inkomstår som omprövningen avser.
+Blankettens år och märkning står i `inkomstar-ÅÅÅÅ.md`. För inkomstår 2025 är det SKV 2104, märkt SKV 2104 28 sv web 01. För inkomstår 2026 är det SKV 2104, märkt SKV 2104 29 sv web 01. Välj inkomstår på blankettens sida. En omprövning ska använda blanketten för det inkomstår som omprövningen avser.
 
 Ange belopp i hela kronor.
 
@@ -16,7 +16,7 @@ När försäljningspris och omkostnadsbelopp fylls i räknar e-tjänsten ut vins
 
 ## Fält i avsnitt D
 
-Rubriken på blanketten för inkomstår 2025: D. Övriga värdepapper, andra tillgångar (kapitalplaceringar t.ex. råvaror, kryptovalutor) m.m.
+Rubriken på blanketten för inkomstår 2025 och 2026: D. Övriga värdepapper, andra tillgångar (kapitalplaceringar t.ex. råvaror, kryptovalutor) m.m.
 
 | Fält | Vad som skrivs |
 |---|---|
@@ -56,7 +56,7 @@ Skatteverkets exempel: Eddie sålde 0,01 bitcoin vid tvåhundra tillfällen. Han
 | Summa vinst | 7.5, den vita rutan | Finns vinst från ej marknadsnoterade fondandelar i det gula fältet: lägg ihop och skriv totalen i den vita rutan |
 | Summa förlust | 8.4, den vita rutan | Finns förlust från ej marknadsnoterade fondandelar i det gula fältet: lägg ihop och skriv totalen i den vita rutan |
 
-Skriv hela förlusten. Inte 70 procent. Källa: texten under avsnitt D på SKV 2104 för inkomstår 2025, och sidan Andra tillgångar (exemplet med guldtacka och diamant, där 30 000 kronor förs till punkt 8.4).
+Skriv hela förlusten. Inte 70 procent. Källa: texten under avsnitt D på SKV 2104 för inkomstår 2025 och 2026, sidan Så fyller du i din deklaration för inkomståret 2026, och sidan Andra tillgångar (exemplet med guldtacka och diamant, där 30 000 kronor förs till punkt 8.4).
 
 Löpande inkomst (ränta, stakingbelöning) ska inte in i avsnitt D. Den ska till punkt 7.2. Fiatvaluta hör till avsnitt C när den avyttras, inte när den tas emot vid en kryptoförsäljning. Se spåren i `belopp-och-skattesatser.md`.
 
@@ -64,7 +64,7 @@ Löpande inkomst (ränta, stakingbelöning) ska inte in i avsnitt D. Den ska til
 
 Du skriver inte under och skickar inte in. Användaren gör det.
 
-På papper skickas K4 med inkomstdeklarationen, till adressen på blanketten. Saknas adress: Skatteverkets sida Skicka blanketter, brev och paket. Deklarationen för inkomstår 2025 kan också skickas till adressen i inkomstdeklarationens årsfil.
+På papper skickas K4 med inkomstdeklarationen, till adressen på blanketten. Saknas adress: Skatteverkets sida Skicka blanketter, brev och paket.
 
 ## Källor
 
@@ -72,3 +72,4 @@ På papper skickas K4 med inkomstdeklarationen, till adressen på blanketten. Sa
 - Skatteverket: [K4, SKV 2104](https://www.skatteverket.se/privat/etjansterochblanketter/blanketterbroschyrer/blanketter/info/2104.4.39f16f103821c58f680006244.html)
 - Skatteverket: [Andra tillgångar](https://www.skatteverket.se/privat/skatter/vardepapper/andratillgangar.4.233f91f71260075abe8800099480.html)
 - Skatteverket: [Deklarera aktier och övriga värdepapper](https://www.skatteverket.se/privat/skatter/vardepapper/deklareraaktierochovrigavardepapper.4.5c281c7015abecc2e201bbd1.html)
+- Skatteverket: [Så fyller du i din deklaration](https://www.skatteverket.se/privat/deklaration/safyllerduidindeklaration.4.3810a01c150939e893f244dd.html), inkomståret 2026

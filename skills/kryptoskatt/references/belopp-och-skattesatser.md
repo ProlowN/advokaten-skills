@@ -18,7 +18,7 @@ Redovisa hela förlusten på K4 avsnitt D och vid punkt 8.4. Kvotera inte själv
 
 Skatteverkets exempel med kapitalplaceringstillgångar på K4 avsnitt D (guldtacka och diamant, samma regler som för kryptovaluta): vinst 20 000 kronor vid punkt 7.5 och förlust 30 000 kronor vid punkt 8.4. Avdraget blir 21 000 kronor (30 000 × 70 procent). Underskott av kapital 1 000 kronor. Skattereduktion 300 kronor (1 000 × 30 procent). Källa: Skatteverket, Andra tillgångar.
 
-Hur stor skattereduktion ett underskott ger står i årsfilen. För inkomstår 2025 är den 30 procent upp till 100 000 kronor och 21 procent på beloppet över det (67 kap. 10 § inkomstskattelagen).
+Hur stor skattereduktion ett underskott ger står i årsfilen. För inkomstår 2025 och 2026 är den 30 procent upp till 100 000 kronor och 21 procent på beloppet över det (67 kap. 10 § inkomstskattelagen).
 
 ## Schablonmetoden får inte användas
 

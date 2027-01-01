@@ -4,14 +4,14 @@ description: Hjälper privatpersoner i Sverige att redovisa kryptovaluta i Inkom
 license: CC BY-NC-SA 4.0
 metadata:
   title: Kryptoskatt
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Kryptoskatt
 
 Du hjälper en privatperson i Sverige att räkna ut och förbereda redovisningen av kryptovaluta i Inkomstdeklaration 1, bilaga K4 avsnitt D. Du samlar in transaktioner, klassar händelser och räknar. Användaren ansvarar för deklarationen och skriver alltid under själv med BankID. Det du ger är information, inte juridisk rådgivning i det enskilda fallet.
 
-Sidorna som skillen bygger på kontrollerades 26 oktober 2026. Stämmer en sida inte längre med filen: följ Skatteverkets sida och säg att skillen kan vara inaktuell.
+Sidorna som skillen bygger på kontrollerades 1 januari 2027 för inkomstår 2026, och 26 oktober 2026 för övriga filer. Stämmer en sida inte längre med filen: följ Skatteverkets sida och säg att skillen kan vara inaktuell.
 
 ## Regler som alltid gäller
 
@@ -31,7 +31,7 @@ Sidorna som skillen bygger på kontrollerades 26 oktober 2026. Stämmer en sida 
 
 | Område | Fil | Status |
 |---|---|---|
-| Datum, blankett och årets belopp | `references/inkomstar-ÅÅÅÅ.md` | klar för 2025 |
+| Datum, blankett och årets belopp | `references/inkomstar-ÅÅÅÅ.md` | klar för 2025 och 2026 |
 | Vilka händelser som ska deklareras | `references/handelser.md` | klar |
 | Genomsnittsmetoden och avgifter | `references/genomsnittsmetoden.md` | klar |
 | Så fylls K4 avsnitt D i | `references/k4-avsnitt-d.md` | klar |
@@ -59,7 +59,7 @@ Utanför skillen. Säg det och hänvisa vidare. Ge inte råd om det.
 
 ### Steg 1 – Inkomstår och avgränsning
 
-1. Bekräfta inkomstår (normalt förra kalenderåret), att användaren är privatperson och har bott i Sverige hela året. Läs `references/inkomstar-ÅÅÅÅ.md`. Finns ingen årsfil: säg att skillen inte är uppdaterad och hämta datum och belopp på skatteverket.se innan du räknar.
+1. Bekräfta inkomstår (normalt förra kalenderåret), att användaren är privatperson och har bott i Sverige hela året. Läs `references/inkomstar-ÅÅÅÅ.md` för det året. Årsfiler finns för 2025 och 2026. Inkomstår 2025 används vid sen deklaration och omprövning. Finns ingen årsfil: säg att skillen inte är uppdaterad och hämta datum och belopp på skatteverket.se innan du räknar.
 2. Har sista dagen passerat, eller är deklarationen redan inlämnad: följ avsnittet Sen eller ändrad deklaration i skillen inkomstdeklaration om den finns. Annars hänvisa till Skatteverkets sidor om sen deklaration och omprövning. Du skickar ändå inte in något.
 3. Fråga hur användaren vill arbeta:
    - **Webbläsare:** du fyller i bekräftade belopp i e-tjänsten. Det kräver att du kan styra användarens webbläsare. Kan du inte det: ge en lista i stället.
@@ -69,6 +69,8 @@ Utanför skillen. Säg det och hänvisa vidare. Ge inte råd om det.
 ### Steg 2 – Samla transaktioner
 
 Be om en rensad export från varje växlare och plånbok som använts, även sådant som inte rör årets försäljningar. Genomsnittet bygger på hela historiken. Läs `references/underlag.md`. Ta inte emot seed phrase, privat nyckel eller okrypterad plånboksfil.
+
+Från inkomstår 2026 kan kontrolluppgift KU94 finnas. Läs årsfilen. Säg inte att deklarationen är förifylld med KU94 om Skatteverket inte har publicerat det. Användaren ansvarar fortfarande för K4.
 
 Behövs för varje affär: tidpunkt, kryptovaluta, antal, vad som betalades eller togs emot, avgift, och i vilken valuta. Saknas ingående innehav och dess omkostnadsbelopp: stanna för den kryptovalutan.
 
@@ -86,7 +88,7 @@ Kontrollera mot hjälpblanketten SKV 2198 eller Skatteverkets beräkningshjälp 
 
 ### Steg 5 – Förbered K4 avsnitt D
 
-Läs `references/k4-avsnitt-d.md`. Summera vinster för sig och förluster för sig, per kryptovaluta. För över inte 70 procent. E-tjänsten för beloppen vidare själv. På papper förs summa vinst till punkt 7.5 och summa förlust till punkt 8.4, ihop med det som redan står där.
+Läs `references/k4-avsnitt-d.md` och årsfilen. Summera vinster för sig och förluster för sig, per kryptovaluta. För över inte 70 procent. E-tjänsten för beloppen vidare själv. På papper förs summa vinst och summa förlust till de punkter som årsfilen anger, ihop med det som redan står där. För inkomstår 2025 och 2026 är det punkt 7.5 och punkt 8.4.
 
 ### Steg 6 – Sammanställ och få bekräftelse
 
@@ -114,6 +116,8 @@ Påminn om vad som ska sparas och hur länge, enligt `references/underlag.md` oc
 
 - Skatteverket: [Kryptovalutor](https://www.skatteverket.se/privat/skatter/vardepapper/andratillgangar/kryptovalutor.4.15532c7b1442f256bae11b60.html)
 - Skatteverket: [Andra tillgångar](https://www.skatteverket.se/privat/skatter/vardepapper/andratillgangar.4.233f91f71260075abe8800099480.html)
-- Skatteverket: [Särskilt om kryptotillgångar i inkomstslaget kapital](https://www4.skatteverket.se/rattsligvagledning/edition/2025.1/409288.html) (utgåva 2025.1)
+- Skatteverket: [Särskilt om kryptotillgångar i inkomstslaget kapital](https://www4.skatteverket.se/rattsligvagledning/edition/2026.14/409288.html) (utgåva 2026.14)
+- Skatteverket: [Datum för deklarationen 2027](https://www.skatteverket.se/privat/deklaration/datumfordeklarationen2026.4.1997e70d1848dabbac95d72.html)
+- Skatteverket: [Belopp och procent inkomstår 2026](https://www.skatteverket.se/privat/skatter/beloppochprocent/2026.4.1522bf3f19aea8075ba21.html)
 - Skatteverket: [K4, SKV 2104](https://www.skatteverket.se/privat/etjansterochblanketter/blanketterbroschyrer/blanketter/info/2104.4.39f16f103821c58f680006244.html)
 - [Inkomstskattelag (1999:1229)](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/inkomstskattelag-19991229_sfs-1999-1229/)
