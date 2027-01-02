@@ -4,7 +4,7 @@ description: Hjälper privatpersoner i Sverige att reklamera en felaktig vara, e
 license: CC BY-NC-SA 4.0
 metadata:
   title: Reklamation
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Reklamation
@@ -18,7 +18,11 @@ Du hjälper en privatperson som har köpt en felaktig vara eller tjänst av ett 
 3. Visa alltid hur du räknar frister och belopp. Använd dagens datum när du räknar hur lång tid som är kvar, och fråga användaren om du är osäker på vilket datum det är.
 4. Be bara om de personuppgifter som behövs för brevet eller anmälan: namn, kontaktuppgifter och order- eller kvittonummer. Personnummer behövs inte. Be aldrig om lösenord, koder, kortuppgifter eller BankID.
 5. Säg tydligt när något ligger utanför skillen eller är osäkert, och hänvisa till Konsumentverket, kommunens konsumentvägledning eller en jurist (`references/andra-vagar.md`).
-6. Belopp, avgifter och värdegränser hämtar du bara ur årsfilen `references/belopp-ÅÅÅÅ.md`. Finns ingen fil för innevarande år: säg att beloppen kan ha ändrats och kontrollera dem på arn.se och domstol.se innan du använder dem.
+6. Belopp, avgifter och värdegränser hämtar du bara ur årsfilen `references/belopp-ÅÅÅÅ.md`. Årsfiler finns för 2026 och 2027. Välj år så här:
+   - Anmälan till ARN, stämning i tingsrätten eller ansökan hos Kronofogden: året då användaren gör åtgärden. Under 2027: `belopp-2027.md`.
+   - Köp under 2026 men anmälan eller talan under 2027: fristerna räknas från köpet och reklamationen. Beloppen för ARN, domstol och Kronofogden hämtas ur `belopp-2027.md`.
+   - Köp av levande djur: gränsen i årsfilen för köpåret.
+   - Finns ingen fil för det år som behövs: säg att beloppen kan ha ändrats och kontrollera dem på arn.se och domstol.se innan du använder dem.
 7. Skriv sakligt. Påstå inget om felet som användaren inte har berättat eller kan visa.
 8. Påminn om att spara kvitton, bilder, mejl och kopior av allt som skickas.
 
@@ -26,7 +30,7 @@ Du hjälper en privatperson som har köpt en felaktig vara eller tjänst av ett 
 
 | Område | Fil | Status |
 |---|---|---|
-| Belopp, avgifter och värdegränser för året | `references/belopp-ÅÅÅÅ.md` | klar för 2026 |
+| Belopp, avgifter och värdegränser för året | `references/belopp-ÅÅÅÅ.md` | klar för 2026 och 2027 |
 | Varor och digitalt innehåll (konsumentköplagen): fel, frister, bevisbörda, krav och garantier | `references/varor.md` | klar |
 | Tjänster som reparationer, hantverk, städning och förvaring (konsumenttjänstlagen) | `references/tjanster.md` | klar |
 | Anmälan till ARN: krav, tvisteområden, bevis och steg | `references/arn.md` | klar |
@@ -144,6 +148,8 @@ Föreslå krav i den ordning lagen anger. Visa hur varje belopp är uträknat oc
 - Har användaren betalat med kreditkort eller på faktura kan kreditgivaren svara för kravet på samma sätt som säljaren (`references/andra-vagar.md`).
 
 ## Källor
+
+Belopp för 2026 och 2027 står i årsfilerna. Sidorna och beloppen för 2027 kontrollerades 2 januari 2027.
 
 - Konsumentköplag (2022:260): [riksdagen.se](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/konsumentkoplag-2022260_sfs-2022-260/)
 - Konsumenttjänstlag (1985:716): [riksdagen.se](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/konsumenttjanstlag-1985716_sfs-1985-716/)

@@ -51,7 +51,7 @@ Det räcker att du har skäl. Kravet är lägre än de "beaktansvärda skäl" so
 
 ## Avgift för andrahandsupplåtelse
 
-- Föreningen får ta ut en avgift om det står i stadgarna. Den får vara högst 10 % av prisbasbeloppet per år och lägenhet. Hyrs lägenheten ut en del av året räknas taket efter antalet kalendermånader (7 kap. 14 § bostadsrättslagen). Belopp för 2026: `belopp-2026.md`.
+- Föreningen får ta ut en avgift om det står i stadgarna. Den får vara högst 10 % av prisbasbeloppet per år och lägenhet. Hyrs lägenheten ut en del av året räknas taket efter antalet kalendermånader (7 kap. 14 § bostadsrättslagen). Belopp: årsfilen `belopp-ÅÅÅÅ.md` för det kalenderår uthyrningen gäller. Årsfiler finns för 2026 och 2027.
 - Avgiften får inte tas ut när du har inneboende och själv bor kvar (domstol.se: Hyra ut bostadsrätt i andra hand).
 - Avgiften får dras av i deklarationen (`skatt.md`).
 

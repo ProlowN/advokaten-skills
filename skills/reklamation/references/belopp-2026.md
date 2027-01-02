@@ -1,6 +1,14 @@
 # Belopp 2026
 
-Belopp, avgifter och värdegränser som gäller under 2026. Kontrollerade mot källorna den 17 oktober 2026. Övriga filer i skillen hänvisar hit. Gör användaren något efter 2026, eller visar en källa ett annat belopp: kontrollera mot källan innan du använder beloppet.
+Belopp, avgifter och värdegränser som gällde under 2026. Kontrollerade mot källorna den 17 oktober 2026. Behållen för köp, ARN-anmälan och domstolsärenden under 2026. Gör användaren något under 2027: använd `belopp-2027.md`. Visar en källa ett annat belopp: kontrollera mot källan innan du använder beloppet.
+
+## Vilket år gäller
+
+| Situation | Årsfil |
+|---|---|
+| Anmälan till ARN, stämning i tingsrätten eller ansökan hos Kronofogden under 2026 | den här filen |
+| Samma åtgärder under 2027 | `belopp-2027.md` |
+| Köp av levande djur under 2026: gränsen för att avtala bort sexmånadersregeln | den här filen |
 
 ## ARN
 

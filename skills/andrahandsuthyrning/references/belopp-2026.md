@@ -1,6 +1,17 @@
 # Belopp och datum 2026
 
-Gäller under 2026. Kontrollera beloppen igen inför 2027. Övriga filer hänvisar hit.
+Gällde under 2026. Kontrollerade mot källorna den 17 oktober 2026, och skattereglerna för inkomståret 2026 kontrollerades igen den 2 januari 2027. Behållen för uthyrning under 2026 och för deklarationen av inkomståret 2026, som lämnas 2027. För 2027: `belopp-2027.md`.
+
+## Vilket år gäller
+
+| Situation | Årsfil |
+|---|---|
+| Prisbasbelopp och taket för avgiften för andrahandsupplåtelse under 2026 | den här filen |
+| Samma belopp under 2027 | `belopp-2027.md` |
+| Skatt på hyresintäkter under 2026, som deklareras 2027 | den här filen |
+| Skatt på hyresintäkter under 2027, som deklareras 2028 | `belopp-2027.md` |
+
+Hyresintäkter under 2026 deklareras i Inkomstdeklaration 1 under 2027. Sista dag utan anstånd är 3 maj 2027. Sista dag med anstånd är 31 maj 2027. Källa: Skatteverket, Datum för deklarationen 2027. Adressen har kvar 2026 i sökvägen. Rubriken på sidan är 2027.
 
 ## Datum
 
@@ -41,3 +52,4 @@ Belopp som inte ändras mellan åren, till exempel taket på 15 % för möbeltil
 - [Inkomstskattelag (1999:1229)](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/inkomstskattelag-19991229_sfs-1999-1229/) 42 kap. 30–31 §§
 - Skatteverket: [Belopp och procent inkomstår 2026](https://www.skatteverket.se/privat/skatter/beloppochprocent/2026.4.1522bf3f19aea8075ba21.html)
 - Skatteverket: [Hyra ut privatbostad – bostadsrätt, småhus och hyresrätt](https://www.skatteverket.se/privat/fastigheterochbostad/inkomsterfranbostad/hyrautprivatbostadbostadsrattsmahusochhyresratt.4.233f91f71260075abe8800033479.html)
+- Skatteverket: [Datum för deklarationen 2027](https://www.skatteverket.se/privat/deklaration/datumfordeklarationen2026.4.1997e70d1848dabbac95d72.html)
