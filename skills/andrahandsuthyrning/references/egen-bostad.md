@@ -84,7 +84,7 @@ Lagen (2012:978) gäller fortfarande för avtal som ingicks enligt den (övergå
 - Hyresgästen har ingen rätt till förlängning om parterna inte har avtalat det (3 §).
 - Lagen gällde bara den första uthyrningen, och utanför näringsverksamhet. 12 kap. jordabalken gäller i övrigt (1 §).
 - Avtal som ingicks före 1 februari 2013 följer 12 kap. jordabalken (övergångsbestämmelse 2 till lagen 2012:978).
-- Flera sidor på domstol.se om privatuthyrning och bostadsrätt var i oktober 2026 inte uppdaterade och beskriver den gamla lagen. Använd dem bara för äldre avtal.
+- Flera sidor på domstol.se om privatuthyrning och bostadsrätt var den 2 januari 2027 inte uppdaterade och beskriver den gamla lagen. Sidan Nya regler för hyra och bostadsrätt sommaren 2026 säger att övriga sidor uppdateras löpande från början av 2027. Använd de äldre sidorna bara för äldre avtal.
 - Kontrollera: om ett äldre avtal förlängs eller ändras efter 1 juli 2026, blir det då ett nytt avtal enligt den nya lagen? Varken lagen eller de sidor som skillen bygger på besvarar det.
 
 ## Källor

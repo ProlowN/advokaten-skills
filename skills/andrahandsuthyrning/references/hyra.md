@@ -1,6 +1,6 @@
 # Hyran
 
-Belopp som ändras mellan åren står i `belopp-2026.md`. Använd bara belopp som användaren har lämnat och bekräftat. Visa alltid hur du räknar.
+Belopp som ändras mellan åren står i årsfilen `belopp-ÅÅÅÅ.md`. Årsfiler finns för 2026 och 2027. Använd bara belopp som användaren har lämnat och bekräftat. Visa alltid hur du räknar.
 
 ## Välj regel
 

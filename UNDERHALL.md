@@ -55,15 +55,30 @@ Belopp och avgifter står i `skills/reklamation/references/belopp-ÅÅÅÅ.md`.
 
 1. Prisbasbeloppet för nästa år beslutas på hösten. Skapa en ny årsfil med prisbasbeloppet, gränsen för förenklat tvistemål (hälften av prisbasbeloppet), domstolsavgifterna och Kronofogdens avgift. Behåll förra årets fil.
 2. Kontrollera ARN:s avgift och värdegränser i förordningen (2015:739) och på arn.se.
-3. Konsumentkreditlagen (2026:1011) gäller från 20 november 2026. Efter det: uppdatera avsnittet om kreditgivarens ansvar i `references/andra-vagar.md`.
+3. Konsumentkreditlagen (2026:1011) gäller från 20 november 2026. Kreditavtal som ingicks före det datumet följer fortfarande lagen (2010:1846). Kontrollera att `references/andra-vagar.md` skiljer på avtal före och från det datumet.
 4. Kontrollera Konsumentverkets och ARN:s sidor som skillen hänvisar till. Sidor flyttar ibland.
+
+### Kontroll 2 januari 2027
+
+- Ny årsfil `belopp-2027.md`. Prisbasbelopp 59 600 kr enligt förordningen (2026:1779). Förenklat tvistemål högst 29 800 kr. Levande djur: mer än 5 960 kr.
+- ARN:s avgift 150 kr och värdegränserna från 1 augusti 2025 var oförändrade. Domstolsavgifterna 900 kr och 2 800 kr, tilläggsavgifterna 600 kr och 2 500 kr, och Kronofogdens avgift 300 kr var oförändrade. Domstol.se angav småmålsgränsen 29 800 kr för 2027.
+- `belopp-2026.md` ligger kvar. Skillen väljer årsfil efter när anmälan eller talan görs, och efter köpåret för levande djur.
 
 ## andrahandsuthyrning – varje år och när praxis kommer
 
-Belopp och datum står i `skills/andrahandsuthyrning/references/belopp-2026.md`.
+Belopp och datum står i `skills/andrahandsuthyrning/references/belopp-ÅÅÅÅ.md`.
 
-1. Prisbasbeloppet för nästa år: räkna om taket för avgiften för andrahandsupplåtelse (10 % av prisbasbeloppet). Skapa en ny årsfil och uppdatera hänvisningarna.
-2. Kontrollera Skatteverkets sida Hyra ut privatbostad: schablonavdraget, avdragen per typ av bostad och momsgränsen.
-3. Läs domstol.se:s sidor om privatuthyrning och bostadsrätt. I oktober 2026 beskrev flera av dem fortfarande lagen (2012:978). När de är uppdaterade: hänvisa till dem i stället för till propositionen där det går, och ta bort varningarna.
+1. Prisbasbeloppet för nästa år: räkna om taket för avgiften för andrahandsupplåtelse (10 % av prisbasbeloppet). Skapa en ny årsfil och uppdatera hänvisningarna. Behåll förra årets fil för uthyrning och deklaration som gäller det året.
+2. Kontrollera Skatteverkets sida Hyra ut privatbostad: schablonavdraget, avdragen per typ av bostad och momsgränsen. Skatt på ett inkomstår räknas med det årets årsfil, även när deklarationen lämnas året efter.
+3. Läs domstol.se:s sidor om privatuthyrning och bostadsrätt. I oktober 2026 och den 2 januari 2027 beskrev flera av dem fortfarande lagen (2012:978). När de är uppdaterade: hänvisa till dem i stället för till propositionen där det går, och ta bort varningarna.
 4. Följ hyresnämndernas och Svea hovrätts beslut om vad som är en väsentligt högre hyra enligt privatuthyrningslagen och om tidigare andrahandsupplåtelser i bostadsrätt. Lägg till vägledningen i `references/hyra.md` och `references/bostadsratt.md`.
 5. Införs regler om deposition: uppdatera `references/kontrakt.md` och `references/andrahandshyresgast.md`.
+
+### Kontroll 2 januari 2027
+
+- Ny årsfil `belopp-2027.md`. Prisbasbelopp 59 600 kr. Högsta avgift för andrahandsupplåtelse 5 960 kr per år, 496,67 kr per kalendermånad.
+- Schablonavdraget 40 000 kr, avdraget 20 % och skatten 30 % var oförändrade. Momsgränsen 120 000 kr stod kvar i 18 kap. 4 § mervärdesskattelagen och på Skatteverkets sida.
+- Inkomstår 2026 deklareras 2027. Sista dag utan anstånd 3 maj 2027. `belopp-2026.md` ligger kvar för det.
+- Datum för deklarationen av inkomståret 2027 var inte publicerade.
+- Domstol.se: Hyra ut bostadsrätt i andra hand (uppdaterad 21 mars 2023) och Hyra ut egen bostad – privatuthyrningslagen (uppdaterad 25 april 2023) beskrev fortfarande den gamla lagen. Översiktssidan säger att övriga sidor uppdateras från början av 2027.
+- Ingen ny vägledning från hyresnämnd eller Svea hovrätt om väsentligt högre hyra enligt privatuthyrningslagen lades in. Inga nya regler om deposition var införda. Propositionen 2025/26:187 säger att utredningens förslag om deposition bereds vidare.

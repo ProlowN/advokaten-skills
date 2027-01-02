@@ -1,6 +1,6 @@
 # Skatt på hyresintäkter
 
-Gäller den som hyr ut. Den som hyr betalar ingen skatt på hyran. Belopp: `belopp-2026.md`. Hyresintäkter under ett år deklareras i Inkomstdeklaration 1 året efter.
+Gäller den som hyr ut. Den som hyr betalar ingen skatt på hyran. Belopp: årsfilen `belopp-ÅÅÅÅ.md` för inkomståret. Hyresintäkter under 2026 deklareras 2027 och räknas med `belopp-2026.md`. Hyresintäkter under 2027 räknas med `belopp-2027.md`. Hyresintäkter under ett år deklareras i Inkomstdeklaration 1 året efter.
 
 ## Reglerna i korthet
 
@@ -13,9 +13,9 @@ Gäller den som hyr ut. Den som hyr betalar ingen skatt på hyran. Belopp: `belo
 
 ## Schablonavdrag
 
-- 40 000 kr per år för varje privatbostad, privatbostadsfastighet eller hyreslägenhet (42 kap. 30 § inkomstskattelagen).
+- Schablonavdraget per år för varje privatbostad, privatbostadsfastighet eller hyreslägenhet står i årsfilen för inkomståret (42 kap. 30 § inkomstskattelagen). För inkomstår 2026 och 2027 är det 40 000 kr.
 - Avdraget gäller per bostad, inte per person. Är ni flera som äger bostaden eller står på hyreskontraktet delar ni avdraget efter era andelar (Skatteverket).
-- Har du ägt bostaden bara en del av året: 40 000 kr / 12 × antal månader. Hyr du ut flera bostäder får du ett avdrag för varje bostad. Har du flera intäkter från samma bostad får du ändå bara ett avdrag (Skatteverket).
+- Har du ägt bostaden bara en del av året: schablonavdraget / 12 × antal månader. Hyr du ut flera bostäder får du ett avdrag för varje bostad. Har du flera intäkter från samma bostad får du ändå bara ett avdrag (Skatteverket).
 
 ## Avdrag som beror på typ av bostad
 
@@ -47,7 +47,7 @@ Intäkt: 12 000 × 8 = 96 000 kr. Avdrag: schablonavdraget 40 000 kr, avgiften u
 
 - Uthyrning till din egen eller en närståendes arbetsgivare, eller till ett handelsbolag där du eller en närstående är delägare. Då gäller andra regler (42 kap. 32 § inkomstskattelagen).
 - Bostadsrätt i en oäkta bostadsrättsförening. Då ges inget schablonavdrag (Skatteverket).
-- Uthyrning som liknar hotellverksamhet. Moms kan bli aktuell (Skatteverket; gränsen i `belopp-2026.md`).
+- Uthyrning som liknar hotellverksamhet. Moms kan bli aktuell (Skatteverket; gränsen i årsfilen för inkomståret).
 - Uthyrning som räknas som näringsverksamhet (Skatteverket).
 
 ## Deklarationen
@@ -62,3 +62,5 @@ Intäkt: 12 000 × 8 = 96 000 kr. Avdrag: schablonavdraget 40 000 kr, avgiften u
 - Skatteverket: [Hyra ut privatbostad – bostadsrätt, småhus och hyresrätt](https://www.skatteverket.se/privat/fastigheterochbostad/inkomsterfranbostad/hyrautprivatbostadbostadsrattsmahusochhyresratt.4.233f91f71260075abe8800033479.html)
 - Skatteverket: [Uthyrning m.m. (hjälpblankett), SKV 2199](https://www.skatteverket.se/privat/etjansterochblanketter/blanketterbroschyrer/blanketter/info/2199.4.19b9f599116a9e8ef3680002386.html)
 - Skatteverket: [Belopp och procent inkomstår 2026](https://www.skatteverket.se/privat/skatter/beloppochprocent/2026.4.1522bf3f19aea8075ba21.html)
+- Skatteverket: [Belopp och procent inkomstår 2027](https://www.skatteverket.se/privat/skatter/beloppochprocent/2027.4.259bdaed1a2157281e36c1.html)
+- Skatteverket: [Datum för deklarationen 2027](https://www.skatteverket.se/privat/deklaration/datumfordeklarationen2026.4.1997e70d1848dabbac95d72.html)

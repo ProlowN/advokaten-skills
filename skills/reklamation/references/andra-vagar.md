@@ -15,7 +15,7 @@ Avgifter och beloppsgränser står i årsfilen (`belopp-ÅÅÅÅ.md`). Användar
 
 - Vid kreditköp får användaren göra samma invändningar mot kreditgivaren som mot säljaren. Har användaren på grund av köpet rätt till återbetalning, skadestånd eller annan betalning, svarar kreditgivaren lika med säljaren, men inte för mer än användaren har fått genom krediten (29 § konsumentkreditlagen (2010:1846); 4 kap. 20 § konsumentkreditlagen (2026:1011)).
 - Har användaren betalat med till exempel kreditkort eller faktura och företaget inte betalar tillbaka eller inte svarar, kan användaren kontakta kreditgivaren och hänvisa till invändningsrätten. Betalade användaren med ett debetkort avgör kortets villkor vad som gäller (Konsumentverket).
-- **Kontrollera:** vilken lag som gäller för användarens kreditavtal. Konsumentkreditlagen (2026:1011) gäller från den 20 november 2026. För kreditavtal som har ingåtts före det datumet gäller den äldre lagen (2010:1846) (övergångsbestämmelserna till 2026 års lag, punkt 3).
+- Vilken lag som gäller beror på när kreditavtalet ingicks. Konsumentkreditlagen (2026:1011) gäller från den 20 november 2026. För kreditavtal som har ingåtts före det datumet gäller den äldre lagen (2010:1846) (övergångsbestämmelserna till 2026 års lag, punkt 3). Båda lagarna ger samma rätt att göra invändningar mot kreditgivaren. Fråga när kreditavtalet ingicks.
 
 ## Kronofogden: betalningsföreläggande
 
